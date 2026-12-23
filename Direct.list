@@ -15,7 +15,6 @@ DOMAIN-SUFFIX,files.1drv.com
 DOMAIN-SUFFIX,oneclient.sfx.ms
 DOMAIN-SUFFIX,skydrive.wns.windows.com
 DOMAIN-SUFFIX,sharepoint.com
-DOMAIN-SUFFIX,sharepoint.com
 
 # 域名关键字匹配
 DOMAIN-KEYWORD,baidu
